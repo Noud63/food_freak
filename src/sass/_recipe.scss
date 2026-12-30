@@ -1,31 +1,33 @@
 .recipe {
   background-color: $color-grad-1;
-
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  z-index: -999;
   ///////////
   // FIGURE
   &__fig {
     height: 32rem;
     position: relative;
     // transform: scale(1.04) translateY(-1px);
-    transform-origin: top;
-   
+    // transform-origin: top;
 
-    &::before {
-      content: '';
-      display: block;
-      height: 100%;
-      width: 100%;
-      position: absolute;
-      top: 0;
-      left: 0;
-      // background-image: linear-gradient(
-      //   to right bottom,
-      //   $color-grad-1,
-      //   $color-grad-2
-      // );
-      opacity: 0.6;
-   
-    }
+    // &::before {
+    //   content: '';
+    //   display: block;
+    //   height: 100%;
+    //   width: 100%;
+    //   position: absolute;
+    //   top: 0;
+    //   left: 0;
+    //   // background-image: linear-gradient(
+    //   //   to right bottom,
+    //   //   $color-grad-1,
+    //   //   $color-grad-2
+    //   // );
+    //   opacity: 0.6;
+
+    // }
   }
 
   &__img {
@@ -33,25 +35,21 @@
     display: block;
     height: 100%;
     object-fit: cover;
-       
   }
 
   &__title {
     position: absolute;
-  // border: 1px solid red;
-  width: 100%;
- bottom: 0px;
- text-align: center;
- padding: 10px 0;
-background-color:rgb(225, 243, 228, .7);
+    width: 100%;
+    bottom: 0px;
+    text-align: center;
+    padding: 10px 0;
+    background-color: rgb(225, 243, 228, 0.7);
     span {
       -webkit-box-decoration-break: clone;
       box-decoration-break: clone;
       padding: 1.3rem 2rem;
       color: $color-grad-4;
     }
-
-  
   }
 
   ///////////
@@ -68,7 +66,7 @@ background-color:rgb(225, 243, 228, .7);
     text-transform: uppercase;
     display: flex;
     align-items: center;
-    color:$color-primary; 
+    color: $color-primary;
 
     &:not(:last-child) {
       margin-right: 4.5rem;
@@ -124,7 +122,7 @@ background-color:rgb(225, 243, 228, .7);
     flex-direction: column;
     align-items: center;
     border-bottom: 2px dotted darkred;
-     color: $color-primary;
+    color: $color-primary;
   }
 
   &__ingredient-list {
@@ -156,7 +154,7 @@ background-color:rgb(225, 243, 228, .7);
   ///////////
   // DIRECTIONS
   &__directions {
-    padding: 5rem 10rem;
+    padding: 6rem 5rem;
     padding-bottom: 5rem;
     display: flex;
     flex-direction: column;

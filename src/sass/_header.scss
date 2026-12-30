@@ -2,11 +2,12 @@
 
 
 .header {
-  grid-area: head;
+  // grid-area: head;
     background-image: $color-grad-1;
   display: flex;
   align-items: center;
   justify-content: space-between;
+  padding: 2rem 0 ;
 
   &__logo {
     margin-left: 3.4rem;

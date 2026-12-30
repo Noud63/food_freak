@@ -71,7 +71,7 @@ const controlSearchResults = async function (query) {
 //Click Handler pagination buttons
 const controlPagination = function (goToPage) {
   //Render new results (Repeat the same methods as in controlsearchresults)
-  resultsView.render(model.getSearchResultsPage(goToPage))    //render overwrites the parentElemnt due to the clear method
+  resultsView.render(model.getSearchResultsPage(goToPage))    //render overwrites the parentElement due to the clear method
 
   //Render new pagination buttons
   paginationView.render(model.state.search)   // state changes to new page
@@ -169,6 +169,7 @@ const init = async () => {
       }, 1);
     }
   }
+  
 }
 
 init();
