@@ -51,7 +51,6 @@ const controlSearchResults = async function (query) {
     // If no query provided, get it from search view
     if (!query) {
       query = searchView.getQuery();
-      if (!query) return;
     }
 
     // Load search results
@@ -71,7 +70,7 @@ const controlSearchResults = async function (query) {
 //Click Handler pagination buttons
 const controlPagination = function (goToPage) {
   //Render new results (Repeat the same methods as in controlsearchresults)
-  resultsView.render(model.getSearchResultsPage(goToPage))    //render overwrites the parentElemnt due to the clear method
+  resultsView.render(model.getSearchResultsPage(goToPage))    //render overwrites the parentElement due to the clear method
 
   //Render new pagination buttons
   paginationView.render(model.state.search)   // state changes to new page
@@ -155,6 +154,7 @@ const init = async () => {
   // Load pizza recipes by default on page load
   // First check if there's a hash in the URL (specific recipe selected)
   const hash = window.location.hash.slice(1);
+  
   if (!hash) {
     // No specific recipe selected, load pizza recipes by default
     await controlSearchResults('pizza');
@@ -169,6 +169,9 @@ const init = async () => {
       }, 1);
     }
   }
+
+  console.log(hash)
+
 }
 
 init();

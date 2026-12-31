@@ -58,7 +58,7 @@ export const loadSearchResults = async function (query) {
         const data = await AJAX(`${API_URL}?search=${query}&key=${KEY}`)   // adds the key, so loading the recipes includes our own recipes with our own key 
         const recipe = data.data.recipes                                   // Not jonas his api key!
         
-        if (query === 'pizza') {
+        if (query) {
             recipe.splice(0, 1)
         }
 

@@ -2,12 +2,14 @@
   padding: 1rem 0;
   display: flex;
   flex-direction: column;
+  width: 100%;
+  max-width: 400px;
+  padding-bottom: 4rem;
 }
 
 .results {
   list-style: none;
   margin-bottom: 2rem;
- 
 }
 
 .pagination {
