@@ -1,9 +1,5 @@
 .recipe {
   background-color: $color-grad-1;
-  display: flex;
-  flex: 1;
-  flex-direction: column;
-  z-index: -999;
   ///////////
   // FIGURE
   &__fig {
